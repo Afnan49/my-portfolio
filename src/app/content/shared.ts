@@ -59,7 +59,7 @@ export const portfolioSite: Project = {
   ],
   tags: ['Angular 22', 'TypeScript', 'CSS', 'Vitest'],
   image: { src: 'images/portfolio.webp', alt: 'First screen of this portfolio' },
-  link: { label: 'View the code', href: 'https://github.com/Afnan49/angular-portfolio' },
+  link: { label: 'View the code', href: 'https://github.com/Afnan49/my-portfolio' },
 };
 
 export const inventory: Project = {
