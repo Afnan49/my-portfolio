@@ -10,7 +10,7 @@ export const contact = {
 };
 
 export const stats: Stat[] = [
-  { value: '3 years', label: 'of professional web development' },
+  { value: '3+ years', label: 'of professional web development' },
   { value: '10 projects', label: 'delivered for freelance clients' },
   { value: 'About 1,000', label: 'students taught at ITI' },
 ];
