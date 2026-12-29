@@ -1,0 +1,42 @@
+<app-site-header />
+
+<main>
+  <section id="intro">
+    <app-hero
+      class="container"
+      [role]="portfolio.role"
+      [intro]="portfolio.intro"
+      [stats]="portfolio.stats"
+    />
+  </section>
+
+  <section id="projects" class="raised">
+    <div class="container stack">
+      <h2>Projects</h2>
+      @for (project of portfolio.projects; track project.title) {
+        <app-project-card [project]="project" />
+      }
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="container stack">
+      <h2>Experience</h2>
+      <app-experience [jobs]="portfolio.jobs" />
+    </div>
+  </section>
+
+  <section id="skills" class="raised">
+    <div class="container stack">
+      <h2>Skills</h2>
+      <app-skills [groups]="portfolio.skills" />
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container stack">
+      <h2>Get in touch</h2>
+      <app-contact [note]="portfolio.contactNote" />
+    </div>
+  </section>
+</main>
